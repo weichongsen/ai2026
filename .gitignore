@@ -1,0 +1,40 @@
+# Environment & Secrets
+.env
+.env.*
+*.env
+config/db_supabase.local.php
+
+# Logs
+*.log
+logs/
+error_log
+
+# Cache / Temp
+temp/
+cache/
+*.cache
+__pycache__/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies
+vendor/
+node_modules/
+
+# Uploads (user generated)
+uploads/
+static/audio/*.mp3
+static/audio/*.wav
+
+# Railway
+.railway/

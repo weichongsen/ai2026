@@ -1,0 +1,9 @@
+{
+    "name": "ai/cyber-lottery",
+    "description": "AI Lottery Prediction Expert Pro Max - Cyberpunk Ultimate Edition",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "license": "MIT"
+}

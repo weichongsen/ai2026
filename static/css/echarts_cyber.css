@@ -1,0 +1,62 @@
+/**
+ * 【文件名：static/css/echarts_cyber.css】
+ * ECharts 赛博朋克主题风格覆盖
+ * 配合 echarts_render.js 使用
+ */
+
+.echarts-container {
+    width: 100%;
+    min-height: 350px;
+    background: rgba(5, 15, 30, 0.5);
+    border: 1px solid rgba(0, 245, 255, 0.1);
+    border-radius: 6px;
+    padding: 8px;
+}
+
+/* ECharts 标签主题覆盖 */
+.cyber-echarts-label {
+    fill: var(--cyber-cyan) !important;
+    font-family: 'Courier New', monospace !important;
+}
+
+.chart-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 350px;
+    color: #667788;
+    font-size: 13px;
+}
+
+.chart-loading::after {
+    content: '';
+    width: 16px;
+    height: 16px;
+    border: 2px solid var(--cyber-cyan);
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: chart-spin 0.8s linear infinite;
+    margin-left: 8px;
+}
+
+@keyframes chart-spin {
+    to { transform: rotate(360deg); }
+}
+
+.chart-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 350px;
+    color: #445566;
+    font-size: 14px;
+}
+
+.chart-error {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 350px;
+    color: var(--cyber-red);
+    font-size: 13px;
+}
